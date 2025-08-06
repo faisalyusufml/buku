@@ -1,0 +1,17 @@
+---
+title: "Belajar Sendiri Desain 3D Rumah dengan Google SketchUp"
+image: "https://cdn.gramedia.com/uploads/items/9786020483467_Belajar-Sendi.jpg"
+description: "Mendesain rumah dalam bentuk 3 dimensi dengan mudah dan cepat bisa dilakukan dengan program grafis Google SketchUp. Tampilan desain yang dihasilkan juga terlihat cantik dan menawan sehingga program ini sangat bisa diandalkan karena kemudahan dalam pengoperasian dan hasil desain 3D rumah yang dihasilkan juga terlihat bagus dan realistik. Desain yang dihasilkan dapat digunakan sebagai bahan presentasi kepada klien maupun referensi contoh desain rumah bagi pemilik rumah yang ingin membangun hunian idaman. 
+
+Buku ini akan memandu Anda langkah demi langkah dalam membuat desain 3 dimensi rumah yang cantik, mulai dari mendesain denah rumah, membuat dinding, mendesain bukaan pintu dan jendela, serta mendesain atap rumah. Setiap tahapan akan dijelaskan secara sederhana dan berurutan sehingga mudah dipahami dan dapat langsung diaplikasikan di rumah. Setelah proses membuat desain selesai, tahapan untuk menyempurnakan desain adalah proses rendering menggunakan Vray for SketchUp. Tahapan ini sangat penting karena tahapan ini bertujuan untuk menjadikan tampilan desain rumah terlihat nyata dan realistik. Buku ini dirasa semakin lengkap dengan dihadirkannya beberapa contoh desain rumah yang cantik sehingga bisa dijadikan sebagai referensi dan contoh bagi pembaca dalam membuat desain rumah yang diinginkan. 
+
+Setelah membaca tutorial di dalam buku ini, Anda pasti akan mahir dan bisa mendesain sendiri rumah yang terlihat cantik dengan tampilan yang realistik."
+affiliate_url: "https://www.gramedia.com/login?redirectUrl=https%3A%2F%2Faff.gramedia.com%2Fs%2FAoJWogVnMt%3Futm_source%3DAffiliate10533"
+type: "produk"
+---
+
+Mendesain rumah dalam bentuk 3 dimensi dengan mudah dan cepat bisa dilakukan dengan program grafis Google SketchUp. Tampilan desain yang dihasilkan juga terlihat cantik dan menawan sehingga program ini sangat bisa diandalkan karena kemudahan dalam pengoperasian dan hasil desain 3D rumah yang dihasilkan juga terlihat bagus dan realistik. Desain yang dihasilkan dapat digunakan sebagai bahan presentasi kepada klien maupun referensi contoh desain rumah bagi pemilik rumah yang ingin membangun hunian idaman. 
+
+Buku ini akan memandu Anda langkah demi langkah dalam membuat desain 3 dimensi rumah yang cantik, mulai dari mendesain denah rumah, membuat dinding, mendesain bukaan pintu dan jendela, serta mendesain atap rumah. Setiap tahapan akan dijelaskan secara sederhana dan berurutan sehingga mudah dipahami dan dapat langsung diaplikasikan di rumah. Setelah proses membuat desain selesai, tahapan untuk menyempurnakan desain adalah proses rendering menggunakan Vray for SketchUp. Tahapan ini sangat penting karena tahapan ini bertujuan untuk menjadikan tampilan desain rumah terlihat nyata dan realistik. Buku ini dirasa semakin lengkap dengan dihadirkannya beberapa contoh desain rumah yang cantik sehingga bisa dijadikan sebagai referensi dan contoh bagi pembaca dalam membuat desain rumah yang diinginkan. 
+
+Setelah membaca tutorial di dalam buku ini, Anda pasti akan mahir dan bisa mendesain sendiri rumah yang terlihat cantik dengan tampilan yang realistik.
